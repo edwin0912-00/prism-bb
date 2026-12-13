@@ -4,7 +4,7 @@ Find the worker waiting for a decision, see which tasks are still running and ch
 
 ![Prism Status overview with a synthetic six-worker project](docs/overview.png)
 
-[Inspect a worker](docs/lanes.png) · [Check provider availability](docs/providers.png) · [Orchid and Prism contracts](https://github.com/edwin0912-00/studio-projects/tree/main/Orchid-Prism)
+[Inspect a worker](docs/lanes.png) · [Check provider availability](docs/providers.png) · [Orchid and Prism contracts](https://github.com/edwin0912-00/Orchid-Prism-Studio)
 
 *Captured from the React panel with a synthetic snapshot in an isolated browser. The BB host supplied no live session data.*
 
