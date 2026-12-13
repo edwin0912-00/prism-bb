@@ -1,0 +1,48 @@
+{
+  "name": "bb-plugin-prism",
+  "version": "0.1.0",
+  "description": "Read-only Orchid + Prism runtime status dashboard for BB from Prism snapshot JSON files or portable synthetic fixtures.",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/edwin0912-00/prism-bb.git"
+  },
+  "keywords": [
+    "bb-plugin",
+    "orchid",
+    "prism",
+    "status",
+    "dashboard",
+    "read-only"
+  ],
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Prism Status",
+    "description": "Read-only Orchid + Prism runtime dashboard from Prism snapshot JSON files or portable synthetic fixtures.",
+    "branding": {
+      "icon": "./icon.svg"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx",
+    "skills": []
+  },
+  "bbMarketplace": {
+    "category": "tasks-and-workflows"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  },
+  "scripts": {
+    "build": "bb plugin build",
+    "test": "node --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "check:publish": "bb plugin publish --check --offline"
+  }
+}
