@@ -101,3 +101,7 @@ PLUGIN_OVERVIEW.md        Store listing overview
 ## Credits
 
 Built against the [BB plugin SDK](https://www.npmjs.com/package/@get-bb/plugin-sdk) by Michael Yong (MIT) and React (MIT). BB supplies both at runtime.
+
+## Authorship and rights
+
+Original project code by [Edwin Novak](https://github.com/edwin0912-00). Publication grants no additional license to reuse, modify or redistribute this work. Existing licenses, contributor rights and third-party notices remain in effect.
